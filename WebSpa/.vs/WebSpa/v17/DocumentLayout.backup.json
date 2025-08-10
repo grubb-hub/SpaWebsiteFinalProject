@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Repo\\csci213_final_project\\WebSpa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\migrations\\webspa\\20250810024937_booking1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:migrations\\webspa\\20250810024937_booking1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\components\\pages\\auth.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:components\\pages\\auth.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\data\\webspacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:data\\webspacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\components\\pages\\servicepages\\bookingdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:components\\pages\\servicepages\\bookingdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\components\\pages\\servicepages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:components\\pages\\servicepages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\components\\account\\pages\\accessdenied.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:components\\account\\pages\\accessdenied.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\data\\migrations\\20250810024903_booking1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:data\\migrations\\20250810024903_booking1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\data\\migrations\\20250810010241_initialcreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:data\\migrations\\20250810010241_initialcreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|c:\\repo\\csci213_final_project\\webspa\\migrations\\webspa\\20250810010218_initialcreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9A13827-14C8-48EC-AC40-23EE43644486}|WebSpa.csproj|solutionrelative:migrations\\webspa\\20250810010218_initialcreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1014,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250810024937_Booking1.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Migrations\\WebSpa\\20250810024937_Booking1.cs",
+              "RelativeDocumentMoniker": "Migrations\\WebSpa\\20250810024937_Booking1.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Migrations\\WebSpa\\20250810024937_Booking1.cs",
+              "RelativeToolTip": "Migrations\\WebSpa\\20250810024937_Booking1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T02:49:37.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250810024903_Booking1.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\Migrations\\20250810024903_Booking1.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250810024903_Booking1.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\Migrations\\20250810024903_Booking1.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250810024903_Booking1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T02:49:03.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:51:03.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingDetails.razor",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Pages\\ServicePages\\BookingDetails.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ServicePages\\BookingDetails.razor",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Pages\\ServicePages\\BookingDetails.razor",
+              "RelativeToolTip": "Components\\Pages\\ServicePages\\BookingDetails.razor",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:39:45.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebSpaContext.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\WebSpaContext.cs",
+              "RelativeDocumentMoniker": "Data\\WebSpaContext.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\WebSpaContext.cs",
+              "RelativeToolTip": "Data\\WebSpaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:14:07.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "Models\\Appointment.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Models\\Appointment.cs",
+              "RelativeToolTip": "Models\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:14:47.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Auth.razor",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Pages\\Auth.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Auth.razor",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Pages\\Auth.razor",
+              "RelativeToolTip": "Components\\Pages\\Auth.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:06:25.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Pages\\ServicePages\\Details.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ServicePages\\Details.razor",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Pages\\ServicePages\\Details.razor",
+              "RelativeToolTip": "Components\\Pages\\ServicePages\\Details.razor",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwCQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:36:10.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "Models\\Service.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Models\\Service.cs",
+              "RelativeToolTip": "Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:12:52.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:12:58.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccessDenied.razor",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Account\\Pages\\AccessDenied.razor",
+              "RelativeDocumentMoniker": "Components\\Account\\Pages\\AccessDenied.razor",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Components\\Account\\Pages\\AccessDenied.razor",
+              "RelativeToolTip": "Components\\Account\\Pages\\AccessDenied.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:05:09.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250810010241_InitialCreate2.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\Migrations\\20250810010241_InitialCreate2.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250810010241_InitialCreate2.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Data\\Migrations\\20250810010241_InitialCreate2.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250810010241_InitialCreate2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:02:41.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250810010218_InitialCreate2.cs",
+              "DocumentMoniker": "C:\\Repo\\csci213_final_project\\WebSpa\\Migrations\\WebSpa\\20250810010218_InitialCreate2.cs",
+              "RelativeDocumentMoniker": "Migrations\\WebSpa\\20250810010218_InitialCreate2.cs",
+              "ToolTip": "C:\\Repo\\csci213_final_project\\WebSpa\\Migrations\\WebSpa\\20250810010218_InitialCreate2.cs",
+              "RelativeToolTip": "Migrations\\WebSpa\\20250810010218_InitialCreate2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:02:18.541Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1014,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
